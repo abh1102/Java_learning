@@ -14,7 +14,6 @@ import java.util.Map;
 @RequestMapping("/api")
 public class AuthController {
 
-    // ✅ LOGIN API (already done)
     @PostMapping("/login")
     public Map<String, String> login(@RequestBody Login request) {
         if (request.getEmail() == null || request.getEmail().isEmpty() ||
